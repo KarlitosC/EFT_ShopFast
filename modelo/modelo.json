@@ -1,0 +1,12 @@
+{
+  "factores": 3,
+  "interacciones": 150000,
+  "usuarios": 5000,
+  "productos": 500,
+  "rmse": 0.913,
+  "rmse_solo_promedio_usuario": 0.995,
+  "precision_at_10": 0.0802,
+  "precision_at_10_mas_vendidos": 0.0543,
+  "segundos_entrenamiento": 3.4,
+  "nota": "Metricas optimistas: datos sinteticos y evaluacion sobre productos ya existentes."
+}

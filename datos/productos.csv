@@ -1,0 +1,501 @@
+producto_id,nombre,categoria,precio_usd
+1,Orbis Monitores 001,Monitores,666.75
+2,Lumen Hogar inteligente 002,Hogar inteligente,77.42
+3,Zenit Hogar inteligente 003,Hogar inteligente,191.4
+4,Orbis Monitores 004,Monitores,102.05
+5,Altra Accesorios 005,Accesorios,13.39
+6,Kora Camaras 006,Camaras,1088.73
+7,Pixel Camaras 007,Camaras,145.84
+8,Orbis Laptops 008,Laptops,2169.56
+9,Altra Celulares 009,Celulares,233.63
+10,Kora Audio 010,Audio,173.2
+11,Vexa Audio 011,Audio,196.29
+12,Nova Camaras 012,Camaras,319.31
+13,Lumen Monitores 013,Monitores,322.31
+14,Pixel Celulares 014,Celulares,889.5
+15,Lumen Gaming 015,Gaming,320.27
+16,Zenit Camaras 016,Camaras,171.25
+17,Zenit Laptops 017,Laptops,1149.51
+18,Pixel Camaras 018,Camaras,824.15
+19,Lumen Celulares 019,Celulares,336.59
+20,Vexa Gaming 020,Gaming,585.92
+21,Orbis Camaras 021,Camaras,881.97
+22,Altra Audio 022,Audio,218.56
+23,Kora Audio 023,Audio,180.65
+24,Orbis Audio 024,Audio,183.29
+25,Kora Hogar inteligente 025,Hogar inteligente,217.51
+26,Orbis Audio 026,Audio,148.13
+27,Pixel Monitores 027,Monitores,102.35
+28,Pixel Gaming 028,Gaming,140.91
+29,Kora Gaming 029,Gaming,145.57
+30,Zenit Accesorios 030,Accesorios,34.65
+31,Zenit Accesorios 031,Accesorios,35.0
+32,Pixel Accesorios 032,Accesorios,53.33
+33,Zenit Accesorios 033,Accesorios,11.3
+34,Kora Monitores 034,Monitores,757.12
+35,Kora Camaras 035,Camaras,424.22
+36,Nova Camaras 036,Camaras,206.03
+37,Nova Hogar inteligente 037,Hogar inteligente,72.64
+38,Kora Accesorios 038,Accesorios,11.53
+39,Lumen Audio 039,Audio,234.46
+40,Pixel Monitores 040,Monitores,682.12
+41,Vexa Gaming 041,Gaming,234.5
+42,Kora Laptops 042,Laptops,1097.92
+43,Zenit Camaras 043,Camaras,274.99
+44,Vexa Laptops 044,Laptops,763.81
+45,Nova Camaras 045,Camaras,252.72
+46,Pixel Accesorios 046,Accesorios,7.83
+47,Altra Celulares 047,Celulares,331.62
+48,Vexa Celulares 048,Celulares,500.68
+49,Zenit Gaming 049,Gaming,475.71
+50,Orbis Celulares 050,Celulares,770.03
+51,Kora Laptops 051,Laptops,1024.52
+52,Nova Accesorios 052,Accesorios,21.08
+53,Zenit Monitores 053,Monitores,659.66
+54,Zenit Gaming 054,Gaming,205.47
+55,Kora Camaras 055,Camaras,802.01
+56,Zenit Monitores 056,Monitores,355.98
+57,Vexa Camaras 057,Camaras,745.12
+58,Orbis Hogar inteligente 058,Hogar inteligente,178.39
+59,Lumen Gaming 059,Gaming,231.56
+60,Kora Accesorios 060,Accesorios,53.81
+61,Vexa Audio 061,Audio,168.27
+62,Kora Gaming 062,Gaming,427.76
+63,Vexa Gaming 063,Gaming,411.51
+64,Pixel Laptops 064,Laptops,507.66
+65,Pixel Monitores 065,Monitores,623.8
+66,Vexa Celulares 066,Celulares,804.0
+67,Pixel Celulares 067,Celulares,375.88
+68,Nova Laptops 068,Laptops,2182.78
+69,Vexa Monitores 069,Monitores,377.68
+70,Kora Hogar inteligente 070,Hogar inteligente,94.71
+71,Vexa Monitores 071,Monitores,201.32
+72,Lumen Laptops 072,Laptops,1352.02
+73,Orbis Hogar inteligente 073,Hogar inteligente,64.55
+74,Pixel Audio 074,Audio,96.72
+75,Altra Gaming 075,Gaming,343.63
+76,Kora Celulares 076,Celulares,386.5
+77,Kora Accesorios 077,Accesorios,28.19
+78,Altra Camaras 078,Camaras,908.45
+79,Zenit Hogar inteligente 079,Hogar inteligente,39.58
+80,Lumen Laptops 080,Laptops,1618.38
+81,Kora Accesorios 081,Accesorios,64.72
+82,Orbis Audio 082,Audio,28.9
+83,Lumen Monitores 083,Monitores,785.04
+84,Kora Monitores 084,Monitores,737.36
+85,Zenit Laptops 085,Laptops,1591.96
+86,Nova Accesorios 086,Accesorios,56.69
+87,Nova Monitores 087,Monitores,167.94
+88,Pixel Camaras 088,Camaras,177.91
+89,Vexa Hogar inteligente 089,Hogar inteligente,185.31
+90,Kora Hogar inteligente 090,Hogar inteligente,73.0
+91,Nova Celulares 091,Celulares,281.52
+92,Vexa Hogar inteligente 092,Hogar inteligente,184.7
+93,Vexa Gaming 093,Gaming,201.74
+94,Zenit Celulares 094,Celulares,479.45
+95,Vexa Laptops 095,Laptops,414.04
+96,Altra Accesorios 096,Accesorios,72.93
+97,Nova Hogar inteligente 097,Hogar inteligente,127.53
+98,Pixel Accesorios 098,Accesorios,17.94
+99,Nova Accesorios 099,Accesorios,29.69
+100,Orbis Camaras 100,Camaras,719.5
+101,Vexa Hogar inteligente 101,Hogar inteligente,191.0
+102,Nova Audio 102,Audio,242.77
+103,Orbis Hogar inteligente 103,Hogar inteligente,96.72
+104,Nova Accesorios 104,Accesorios,48.04
+105,Pixel Celulares 105,Celulares,303.91
+106,Kora Celulares 106,Celulares,505.51
+107,Orbis Hogar inteligente 107,Hogar inteligente,134.65
+108,Pixel Gaming 108,Gaming,314.83
+109,Altra Accesorios 109,Accesorios,78.05
+110,Orbis Audio 110,Audio,139.67
+111,Kora Laptops 111,Laptops,1583.88
+112,Pixel Laptops 112,Laptops,727.56
+113,Altra Gaming 113,Gaming,326.36
+114,Lumen Camaras 114,Camaras,569.09
+115,Altra Gaming 115,Gaming,214.5
+116,Nova Gaming 116,Gaming,485.05
+117,Orbis Accesorios 117,Accesorios,15.6
+118,Orbis Monitores 118,Monitores,394.01
+119,Zenit Gaming 119,Gaming,116.43
+120,Lumen Accesorios 120,Accesorios,43.77
+121,Orbis Gaming 121,Gaming,406.71
+122,Kora Accesorios 122,Accesorios,72.64
+123,Orbis Gaming 123,Gaming,391.81
+124,Kora Hogar inteligente 124,Hogar inteligente,220.16
+125,Kora Accesorios 125,Accesorios,32.88
+126,Pixel Hogar inteligente 126,Hogar inteligente,233.39
+127,Lumen Monitores 127,Monitores,371.19
+128,Zenit Laptops 128,Laptops,2123.18
+129,Vexa Accesorios 129,Accesorios,30.02
+130,Orbis Gaming 130,Gaming,425.76
+131,Kora Audio 131,Audio,132.84
+132,Kora Laptops 132,Laptops,1068.82
+133,Kora Celulares 133,Celulares,618.58
+134,Orbis Gaming 134,Gaming,503.67
+135,Zenit Camaras 135,Camaras,227.92
+136,Nova Celulares 136,Celulares,200.95
+137,Kora Gaming 137,Gaming,261.71
+138,Lumen Monitores 138,Monitores,561.34
+139,Kora Monitores 139,Monitores,575.9
+140,Kora Laptops 140,Laptops,2046.55
+141,Vexa Celulares 141,Celulares,888.28
+142,Vexa Hogar inteligente 142,Hogar inteligente,124.35
+143,Nova Celulares 143,Celulares,856.04
+144,Vexa Audio 144,Audio,336.15
+145,Altra Gaming 145,Gaming,299.92
+146,Altra Camaras 146,Camaras,590.45
+147,Vexa Celulares 147,Celulares,402.31
+148,Vexa Hogar inteligente 148,Hogar inteligente,204.36
+149,Vexa Accesorios 149,Accesorios,51.07
+150,Nova Laptops 150,Laptops,1120.37
+151,Nova Camaras 151,Camaras,365.25
+152,Orbis Camaras 152,Camaras,805.4
+153,Vexa Gaming 153,Gaming,116.96
+154,Lumen Monitores 154,Monitores,728.98
+155,Zenit Accesorios 155,Accesorios,77.56
+156,Kora Monitores 156,Monitores,461.5
+157,Orbis Monitores 157,Monitores,609.02
+158,Orbis Accesorios 158,Accesorios,30.3
+159,Orbis Audio 159,Audio,313.49
+160,Kora Laptops 160,Laptops,1445.85
+161,Kora Accesorios 161,Accesorios,7.45
+162,Zenit Laptops 162,Laptops,699.55
+163,Orbis Camaras 163,Camaras,953.27
+164,Altra Monitores 164,Monitores,599.0
+165,Pixel Laptops 165,Laptops,1452.44
+166,Orbis Accesorios 166,Accesorios,58.37
+167,Altra Celulares 167,Celulares,502.03
+168,Zenit Laptops 168,Laptops,2042.93
+169,Zenit Gaming 169,Gaming,516.56
+170,Orbis Monitores 170,Monitores,266.18
+171,Vexa Monitores 171,Monitores,389.37
+172,Altra Hogar inteligente 172,Hogar inteligente,29.72
+173,Altra Accesorios 173,Accesorios,76.71
+174,Zenit Accesorios 174,Accesorios,16.2
+175,Pixel Celulares 175,Celulares,588.91
+176,Nova Gaming 176,Gaming,434.94
+177,Vexa Monitores 177,Monitores,516.42
+178,Lumen Gaming 178,Gaming,149.28
+179,Lumen Laptops 179,Laptops,1447.34
+180,Orbis Laptops 180,Laptops,738.46
+181,Altra Hogar inteligente 181,Hogar inteligente,20.26
+182,Kora Celulares 182,Celulares,392.39
+183,Zenit Monitores 183,Monitores,250.73
+184,Altra Monitores 184,Monitores,473.05
+185,Altra Accesorios 185,Accesorios,30.02
+186,Altra Gaming 186,Gaming,515.57
+187,Pixel Camaras 187,Camaras,490.28
+188,Altra Accesorios 188,Accesorios,35.78
+189,Pixel Gaming 189,Gaming,487.99
+190,Zenit Audio 190,Audio,228.72
+191,Vexa Gaming 191,Gaming,306.61
+192,Zenit Camaras 192,Camaras,345.99
+193,Altra Celulares 193,Celulares,895.25
+194,Pixel Celulares 194,Celulares,460.34
+195,Altra Hogar inteligente 195,Hogar inteligente,80.26
+196,Orbis Audio 196,Audio,144.82
+197,Lumen Camaras 197,Camaras,611.57
+198,Zenit Celulares 198,Celulares,619.32
+199,Orbis Monitores 199,Monitores,151.31
+200,Zenit Celulares 200,Celulares,444.05
+201,Kora Gaming 201,Gaming,62.74
+202,Vexa Monitores 202,Monitores,295.4
+203,Lumen Celulares 203,Celulares,396.19
+204,Orbis Hogar inteligente 204,Hogar inteligente,171.99
+205,Lumen Hogar inteligente 205,Hogar inteligente,58.63
+206,Vexa Gaming 206,Gaming,223.37
+207,Zenit Celulares 207,Celulares,160.38
+208,Zenit Accesorios 208,Accesorios,29.81
+209,Pixel Gaming 209,Gaming,593.46
+210,Pixel Camaras 210,Camaras,981.48
+211,Zenit Hogar inteligente 211,Hogar inteligente,166.31
+212,Kora Audio 212,Audio,149.28
+213,Lumen Celulares 213,Celulares,196.56
+214,Vexa Accesorios 214,Accesorios,53.1
+215,Altra Audio 215,Audio,259.18
+216,Lumen Hogar inteligente 216,Hogar inteligente,130.89
+217,Vexa Camaras 217,Camaras,343.54
+218,Kora Audio 218,Audio,337.31
+219,Orbis Monitores 219,Monitores,642.6
+220,Altra Accesorios 220,Accesorios,19.47
+221,Kora Accesorios 221,Accesorios,16.94
+222,Altra Camaras 222,Camaras,792.57
+223,Kora Camaras 223,Camaras,352.05
+224,Orbis Monitores 224,Monitores,783.83
+225,Kora Monitores 225,Monitores,689.55
+226,Orbis Laptops 226,Laptops,1068.73
+227,Vexa Gaming 227,Gaming,460.97
+228,Lumen Monitores 228,Monitores,164.48
+229,Kora Audio 229,Audio,58.19
+230,Zenit Celulares 230,Celulares,336.8
+231,Nova Accesorios 231,Accesorios,72.65
+232,Nova Camaras 232,Camaras,1025.12
+233,Kora Hogar inteligente 233,Hogar inteligente,244.21
+234,Altra Camaras 234,Camaras,506.08
+235,Vexa Hogar inteligente 235,Hogar inteligente,153.44
+236,Altra Laptops 236,Laptops,2087.33
+237,Zenit Camaras 237,Camaras,1120.86
+238,Kora Gaming 238,Gaming,446.44
+239,Pixel Camaras 239,Camaras,729.49
+240,Pixel Camaras 240,Camaras,786.73
+241,Kora Monitores 241,Monitores,90.54
+242,Altra Celulares 242,Celulares,565.01
+243,Altra Camaras 243,Camaras,1124.61
+244,Lumen Hogar inteligente 244,Hogar inteligente,240.62
+245,Kora Gaming 245,Gaming,289.17
+246,Vexa Camaras 246,Camaras,680.73
+247,Nova Monitores 247,Monitores,574.3
+248,Orbis Accesorios 248,Accesorios,43.25
+249,Pixel Celulares 249,Celulares,801.55
+250,Vexa Hogar inteligente 250,Hogar inteligente,91.36
+251,Orbis Laptops 251,Laptops,2189.88
+252,Zenit Laptops 252,Laptops,1959.75
+253,Lumen Laptops 253,Laptops,1542.94
+254,Pixel Laptops 254,Laptops,1540.78
+255,Nova Monitores 255,Monitores,541.68
+256,Pixel Audio 256,Audio,42.25
+257,Vexa Celulares 257,Celulares,461.37
+258,Nova Laptops 258,Laptops,667.26
+259,Zenit Gaming 259,Gaming,248.76
+260,Zenit Audio 260,Audio,161.34
+261,Altra Audio 261,Audio,176.85
+262,Zenit Monitores 262,Monitores,719.99
+263,Zenit Camaras 263,Camaras,895.16
+264,Nova Accesorios 264,Accesorios,5.04
+265,Vexa Monitores 265,Monitores,208.19
+266,Orbis Audio 266,Audio,85.8
+267,Kora Laptops 267,Laptops,625.81
+268,Kora Audio 268,Audio,111.63
+269,Vexa Celulares 269,Celulares,507.39
+270,Lumen Monitores 270,Monitores,783.45
+271,Pixel Laptops 271,Laptops,731.88
+272,Kora Gaming 272,Gaming,37.36
+273,Altra Laptops 273,Laptops,454.88
+274,Orbis Monitores 274,Monitores,294.05
+275,Altra Laptops 275,Laptops,581.11
+276,Vexa Accesorios 276,Accesorios,7.61
+277,Kora Monitores 277,Monitores,110.53
+278,Kora Accesorios 278,Accesorios,43.24
+279,Lumen Monitores 279,Monitores,208.92
+280,Nova Monitores 280,Monitores,131.35
+281,Altra Camaras 281,Camaras,388.64
+282,Lumen Hogar inteligente 282,Hogar inteligente,191.53
+283,Orbis Accesorios 283,Accesorios,46.19
+284,Pixel Accesorios 284,Accesorios,55.18
+285,Nova Camaras 285,Camaras,935.89
+286,Orbis Gaming 286,Gaming,316.49
+287,Lumen Monitores 287,Monitores,772.05
+288,Pixel Monitores 288,Monitores,374.36
+289,Lumen Audio 289,Audio,140.0
+290,Zenit Gaming 290,Gaming,158.88
+291,Vexa Hogar inteligente 291,Hogar inteligente,185.19
+292,Pixel Monitores 292,Monitores,423.09
+293,Vexa Celulares 293,Celulares,471.96
+294,Orbis Celulares 294,Celulares,698.84
+295,Pixel Laptops 295,Laptops,644.55
+296,Kora Gaming 296,Gaming,368.82
+297,Altra Laptops 297,Laptops,2083.43
+298,Lumen Accesorios 298,Accesorios,79.94
+299,Lumen Accesorios 299,Accesorios,40.59
+300,Vexa Monitores 300,Monitores,456.2
+301,Lumen Hogar inteligente 301,Hogar inteligente,245.63
+302,Orbis Audio 302,Audio,198.39
+303,Lumen Camaras 303,Camaras,1056.78
+304,Zenit Camaras 304,Camaras,528.02
+305,Vexa Hogar inteligente 305,Hogar inteligente,160.63
+306,Lumen Hogar inteligente 306,Hogar inteligente,43.88
+307,Orbis Audio 307,Audio,46.84
+308,Vexa Hogar inteligente 308,Hogar inteligente,117.9
+309,Nova Laptops 309,Laptops,1575.47
+310,Zenit Hogar inteligente 310,Hogar inteligente,189.04
+311,Kora Monitores 311,Monitores,351.01
+312,Lumen Monitores 312,Monitores,717.67
+313,Lumen Audio 313,Audio,158.7
+314,Lumen Audio 314,Audio,122.08
+315,Lumen Accesorios 315,Accesorios,33.46
+316,Vexa Gaming 316,Gaming,59.17
+317,Nova Hogar inteligente 317,Hogar inteligente,26.79
+318,Zenit Laptops 318,Laptops,743.01
+319,Pixel Laptops 319,Laptops,2126.42
+320,Kora Celulares 320,Celulares,884.62
+321,Orbis Gaming 321,Gaming,43.19
+322,Kora Laptops 322,Laptops,760.38
+323,Vexa Audio 323,Audio,318.54
+324,Kora Monitores 324,Monitores,425.83
+325,Pixel Camaras 325,Camaras,86.25
+326,Altra Camaras 326,Camaras,197.39
+327,Nova Accesorios 327,Accesorios,8.97
+328,Orbis Celulares 328,Celulares,397.52
+329,Lumen Hogar inteligente 329,Hogar inteligente,173.73
+330,Orbis Accesorios 330,Accesorios,70.23
+331,Nova Monitores 331,Monitores,492.52
+332,Vexa Gaming 332,Gaming,273.55
+333,Kora Laptops 333,Laptops,1643.57
+334,Kora Accesorios 334,Accesorios,42.44
+335,Lumen Gaming 335,Gaming,357.85
+336,Vexa Hogar inteligente 336,Hogar inteligente,206.81
+337,Nova Gaming 337,Gaming,54.05
+338,Kora Audio 338,Audio,130.38
+339,Zenit Laptops 339,Laptops,1874.53
+340,Orbis Monitores 340,Monitores,202.81
+341,Orbis Camaras 341,Camaras,466.64
+342,Orbis Gaming 342,Gaming,264.59
+343,Lumen Laptops 343,Laptops,544.53
+344,Pixel Hogar inteligente 344,Hogar inteligente,216.26
+345,Lumen Gaming 345,Gaming,47.82
+346,Vexa Hogar inteligente 346,Hogar inteligente,192.73
+347,Nova Celulares 347,Celulares,227.25
+348,Lumen Laptops 348,Laptops,765.74
+349,Kora Hogar inteligente 349,Hogar inteligente,208.53
+350,Zenit Celulares 350,Celulares,157.31
+351,Kora Hogar inteligente 351,Hogar inteligente,121.3
+352,Orbis Gaming 352,Gaming,579.11
+353,Vexa Celulares 353,Celulares,897.56
+354,Lumen Camaras 354,Camaras,989.78
+355,Zenit Hogar inteligente 355,Hogar inteligente,63.6
+356,Lumen Camaras 356,Camaras,125.43
+357,Nova Monitores 357,Monitores,374.83
+358,Zenit Hogar inteligente 358,Hogar inteligente,20.39
+359,Kora Camaras 359,Camaras,391.14
+360,Zenit Celulares 360,Celulares,578.36
+361,Nova Monitores 361,Monitores,144.81
+362,Vexa Monitores 362,Monitores,540.51
+363,Zenit Hogar inteligente 363,Hogar inteligente,167.71
+364,Orbis Camaras 364,Camaras,391.71
+365,Vexa Hogar inteligente 365,Hogar inteligente,41.13
+366,Kora Monitores 366,Monitores,344.84
+367,Nova Monitores 367,Monitores,375.41
+368,Altra Accesorios 368,Accesorios,50.97
+369,Zenit Camaras 369,Camaras,915.43
+370,Altra Monitores 370,Monitores,322.25
+371,Nova Audio 371,Audio,97.46
+372,Zenit Celulares 372,Celulares,784.88
+373,Lumen Laptops 373,Laptops,1421.98
+374,Pixel Celulares 374,Celulares,182.15
+375,Lumen Gaming 375,Gaming,50.78
+376,Pixel Celulares 376,Celulares,429.74
+377,Kora Audio 377,Audio,330.42
+378,Orbis Audio 378,Audio,45.22
+379,Kora Hogar inteligente 379,Hogar inteligente,80.49
+380,Lumen Laptops 380,Laptops,2071.86
+381,Altra Monitores 381,Monitores,641.14
+382,Zenit Laptops 382,Laptops,1278.5
+383,Orbis Monitores 383,Monitores,684.84
+384,Nova Accesorios 384,Accesorios,75.78
+385,Kora Laptops 385,Laptops,1496.21
+386,Vexa Celulares 386,Celulares,452.61
+387,Vexa Audio 387,Audio,203.55
+388,Altra Accesorios 388,Accesorios,63.78
+389,Vexa Celulares 389,Celulares,533.74
+390,Pixel Laptops 390,Laptops,1858.05
+391,Pixel Celulares 391,Celulares,582.49
+392,Pixel Hogar inteligente 392,Hogar inteligente,153.32
+393,Orbis Celulares 393,Celulares,886.19
+394,Kora Celulares 394,Celulares,894.86
+395,Kora Gaming 395,Gaming,181.52
+396,Zenit Audio 396,Audio,80.0
+397,Kora Accesorios 397,Accesorios,61.43
+398,Altra Monitores 398,Monitores,796.57
+399,Lumen Camaras 399,Camaras,223.13
+400,Kora Accesorios 400,Accesorios,42.3
+401,Kora Hogar inteligente 401,Hogar inteligente,216.69
+402,Kora Camaras 402,Camaras,862.91
+403,Orbis Gaming 403,Gaming,410.65
+404,Kora Hogar inteligente 404,Hogar inteligente,177.82
+405,Vexa Laptops 405,Laptops,1278.14
+406,Pixel Accesorios 406,Accesorios,69.38
+407,Orbis Laptops 407,Laptops,1757.07
+408,Nova Laptops 408,Laptops,1981.34
+409,Kora Camaras 409,Camaras,880.23
+410,Kora Accesorios 410,Accesorios,42.33
+411,Vexa Gaming 411,Gaming,485.48
+412,Vexa Celulares 412,Celulares,884.75
+413,Lumen Laptops 413,Laptops,1185.23
+414,Lumen Camaras 414,Camaras,848.37
+415,Lumen Gaming 415,Gaming,363.07
+416,Zenit Monitores 416,Monitores,789.4
+417,Lumen Monitores 417,Monitores,513.04
+418,Lumen Camaras 418,Camaras,518.56
+419,Lumen Celulares 419,Celulares,652.24
+420,Orbis Celulares 420,Celulares,318.58
+421,Altra Accesorios 421,Accesorios,40.55
+422,Lumen Audio 422,Audio,30.61
+423,Lumen Camaras 423,Camaras,457.25
+424,Zenit Audio 424,Audio,325.69
+425,Vexa Laptops 425,Laptops,2191.48
+426,Lumen Celulares 426,Celulares,521.93
+427,Lumen Audio 427,Audio,88.06
+428,Lumen Hogar inteligente 428,Hogar inteligente,131.35
+429,Altra Laptops 429,Laptops,2154.31
+430,Orbis Camaras 430,Camaras,933.88
+431,Nova Audio 431,Audio,176.97
+432,Vexa Audio 432,Audio,258.66
+433,Orbis Hogar inteligente 433,Hogar inteligente,75.04
+434,Vexa Camaras 434,Camaras,574.47
+435,Orbis Gaming 435,Gaming,435.9
+436,Orbis Camaras 436,Camaras,87.07
+437,Zenit Audio 437,Audio,217.96
+438,Orbis Laptops 438,Laptops,1300.2
+439,Pixel Camaras 439,Camaras,291.52
+440,Nova Camaras 440,Camaras,653.39
+441,Nova Camaras 441,Camaras,246.21
+442,Zenit Monitores 442,Monitores,236.08
+443,Nova Gaming 443,Gaming,149.54
+444,Nova Laptops 444,Laptops,1689.52
+445,Nova Accesorios 445,Accesorios,61.3
+446,Pixel Accesorios 446,Accesorios,43.46
+447,Orbis Gaming 447,Gaming,255.19
+448,Nova Hogar inteligente 448,Hogar inteligente,102.33
+449,Vexa Audio 449,Audio,123.39
+450,Altra Accesorios 450,Accesorios,31.96
+451,Lumen Camaras 451,Camaras,892.1
+452,Nova Celulares 452,Celulares,373.05
+453,Nova Gaming 453,Gaming,400.3
+454,Kora Hogar inteligente 454,Hogar inteligente,30.84
+455,Nova Celulares 455,Celulares,539.81
+456,Lumen Hogar inteligente 456,Hogar inteligente,31.55
+457,Zenit Monitores 457,Monitores,183.35
+458,Pixel Camaras 458,Camaras,1130.02
+459,Kora Hogar inteligente 459,Hogar inteligente,159.72
+460,Nova Camaras 460,Camaras,91.2
+461,Lumen Audio 461,Audio,194.9
+462,Kora Audio 462,Audio,116.57
+463,Lumen Celulares 463,Celulares,815.91
+464,Kora Hogar inteligente 464,Hogar inteligente,85.53
+465,Lumen Audio 465,Audio,154.22
+466,Altra Camaras 466,Camaras,1112.72
+467,Altra Gaming 467,Gaming,248.91
+468,Zenit Monitores 468,Monitores,316.45
+469,Kora Laptops 469,Laptops,1517.19
+470,Lumen Laptops 470,Laptops,1721.8
+471,Kora Audio 471,Audio,189.48
+472,Altra Celulares 472,Celulares,449.77
+473,Nova Gaming 473,Gaming,588.28
+474,Nova Hogar inteligente 474,Hogar inteligente,132.59
+475,Altra Hogar inteligente 475,Hogar inteligente,132.64
+476,Lumen Laptops 476,Laptops,908.32
+477,Vexa Laptops 477,Laptops,1742.56
+478,Kora Accesorios 478,Accesorios,52.11
+479,Lumen Hogar inteligente 479,Hogar inteligente,143.88
+480,Vexa Monitores 480,Monitores,410.1
+481,Zenit Monitores 481,Monitores,713.76
+482,Vexa Gaming 482,Gaming,455.92
+483,Orbis Laptops 483,Laptops,1219.11
+484,Nova Audio 484,Audio,338.43
+485,Pixel Monitores 485,Monitores,576.37
+486,Zenit Gaming 486,Gaming,407.3
+487,Zenit Monitores 487,Monitores,524.6
+488,Kora Hogar inteligente 488,Hogar inteligente,20.19
+489,Orbis Accesorios 489,Accesorios,47.37
+490,Orbis Celulares 490,Celulares,796.18
+491,Kora Accesorios 491,Accesorios,66.34
+492,Zenit Gaming 492,Gaming,472.81
+493,Orbis Camaras 493,Camaras,833.56
+494,Vexa Laptops 494,Laptops,1570.9
+495,Nova Laptops 495,Laptops,1787.37
+496,Zenit Hogar inteligente 496,Hogar inteligente,40.14
+497,Nova Hogar inteligente 497,Hogar inteligente,116.32
+498,Vexa Camaras 498,Camaras,521.31
+499,Lumen Accesorios 499,Accesorios,60.31
+500,Lumen Gaming 500,Gaming,261.47

@@ -1,0 +1,10 @@
+FROM python:3.13-slim
+WORKDIR /opt/program
+RUN pip install --no-cache-dir fastapi==0.165.0 uvicorn==0.54.0 numpy==2.5.3 pandas==3.0.5
+COPY app ./app
+COPY modelo /opt/ml/model
+ENV PYTHONPATH=/opt/program MODEL_DIR=/opt/ml/model
+# SageMaker ejecuta "serve"
+RUN printf '#!/bin/sh\nexec uvicorn app.servidor_modelo:app --host 0.0.0.0 --port 8080\n' > /usr/local/bin/serve && chmod +x /usr/local/bin/serve
+EXPOSE 8080
+CMD ["serve"]

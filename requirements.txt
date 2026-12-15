@@ -1,0 +1,11 @@
+# Para ejecutar en tu PC (fuera de Docker). Dentro de Docker cada imagen instala lo suyo.
+fastapi==0.165.0
+uvicorn==0.54.0
+requests==2.34.2
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+streamlit==1.67.0
+pytest==9.1.1
+httpx==0.28.1
+locust==2.47.0

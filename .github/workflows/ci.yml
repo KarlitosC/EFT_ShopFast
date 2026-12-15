@@ -1,0 +1,39 @@
+# TU TRABAJO (Hito 6): pipeline minimo  build -> test -> deploy.  GitHub lo ejecuta solo en cada "push".
+# Completa cada TODO. Si algo falla, GitHub te muestra la linea exacta en la pestana "Actions".
+name: ci
+on: [push]
+jobs:
+  build-y-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+      - name: Pruebas
+        run: pytest pruebas -q
+      - name: Construir imagenes
+        run: docker compose build
+  deploy:
+    needs: build-y-test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Desplegar (docker compose up)
+        run: docker compose up -d --build
+      - name: Esperar a que el sistema este listo
+        run: |
+          for i in $(seq 1 30); do
+            curl -ksf https://localhost:8443/salud && exit 0
+            sleep 3
+          done
+          docker compose logs
+          exit 1
+      - name: Verificar contrato por HTTPS
+        run: |
+          pip install requests
+          python verificar_contrato.py --url https://localhost:8443 --clave clave-de-prueba --limite 100
+      - name: Apagar
+        if: always()
+        run: docker compose down
